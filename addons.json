@@ -20,10 +20,17 @@
       "development",
       "feature/1_20_5",
       "feature/added-bamboo-too-sawtable",
+      "feature/generated-readme",
       "feature/java8-universal-jar",
+      "feature/next",
+      "feature/recipe-craft-fixes",
       "feature/storage-phase-2",
       "feature/unlock-items-in-recipe-menu",
+      "feature/zh-tw-wording",
       "fix/ExplosiveTool_drops_missing",
+      "fix/core-too-old",
+      "fix/item-losses",
+      "fix/live-text-in-guide",
       "fix/seach-cheat-permission-check",
       "fix/teleport-time-overflow",
       "main",
@@ -97,6 +104,8 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
+        "fix/item-losses",
         "main"
       ]
     },
@@ -114,6 +123,7 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
         "main"
       ]
     },
@@ -129,6 +139,7 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
         "main"
       ]
     },
@@ -146,6 +157,7 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
         "main"
       ]
     },
@@ -163,6 +175,8 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
+        "fix/item-losses",
         "main"
       ]
     },
@@ -180,6 +194,7 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
         "main"
       ]
     },
@@ -197,6 +212,7 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
         "main"
       ]
     },
@@ -215,6 +231,7 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
         "main"
       ]
     },
@@ -232,6 +249,8 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
+        "fix/item-losses",
         "main"
       ]
     },
@@ -251,6 +270,8 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
+        "fix/enchanted-machine-core",
         "main"
       ]
     },
@@ -268,6 +289,7 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
         "main"
       ]
     },
@@ -286,6 +308,7 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
         "main"
       ]
     },
@@ -303,6 +326,7 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
         "main"
       ]
     },
@@ -320,6 +344,7 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
         "main"
       ]
     },
@@ -335,6 +360,7 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
         "main"
       ]
     },
@@ -352,6 +378,7 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
         "main"
       ]
     },
@@ -367,6 +394,7 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
         "main"
       ]
     },
@@ -382,6 +410,8 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
+        "fix/item-losses",
         "main"
       ]
     },
@@ -399,6 +429,7 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
         "main"
       ]
     },
@@ -413,7 +444,11 @@
       "defaultBranch": "main",
       "branches": [
         "development",
+        "feature/configurable-rates",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
+        "fix/core-too-old-on-development",
+        "fix/generator-rate",
         "main"
       ]
     },
@@ -431,6 +466,8 @@
       "branches": [
         "development",
         "feature/java8-universal-jar",
+        "fix/core-too-old",
+        "fix/item-losses",
         "main"
       ]
     },
@@ -444,6 +481,7 @@
       "defaultBranch": "main",
       "branches": [
         "development",
+        "fix/core-too-old",
         "main"
       ]
     },
@@ -457,6 +495,7 @@
       "defaultBranch": "main",
       "branches": [
         "development",
+        "fix/core-too-old",
         "main"
       ]
     },
@@ -473,6 +512,7 @@
         "development",
         "feature/allow_disabling_drops",
         "feature/blob-builds",
+        "fix/core-too-old",
         "main"
       ]
     }
