@@ -20,6 +20,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node src/detect.mjs
+      - name: Name the commit author
+        uses: intisy/workflows/.github/actions/commit-author@main
       - name: Commit if changed
         id: commit
         run: |
