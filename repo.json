@@ -1,0 +1,5 @@
+{
+  "format": 4,
+  "name": "manifest",
+  "description": "Auto-detected source of truth for Slimefun core, libraries, and addons (addons.json)"
+}
